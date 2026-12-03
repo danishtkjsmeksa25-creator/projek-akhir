@@ -1,78 +1,32 @@
-🔧 Bengkel Track – Aplikasi Peminjaman Alat Bengkel
-(exe ada di release pojok kanan)
+# Bengkel Track
 
-📌 Deskripsi Proyek
+Aplikasi desktop berbasis Python untuk membantu
+pencatatan peminjaman dan pengembalian alat bengkel.
 
-Bengkel Track merupakan aplikasi desktop berbasis Python untuk membantu pengelolaan administrasi peminjaman dan pengembalian alat bengkel secara digital. Aplikasi ini dirancang untuk menggantikan pencatatan manual agar data transaksi lebih terstruktur, mudah dikelola, dan dipantau.
+## Fitur
+- Dashboard ringkasan transaksi
+- Formulir peminjaman alat
+- Formulir pengembalian alat
+- Pencatatan kondisi kerusakan
+- Riwayat transaksi
+- Ekspor laporan CSV
+- Penghapusan data terpilih
+- Database SQLite lokal
 
-🎯 Fitur Utama
+## Teknologi
+- Python
+- Tkinter
+- SQLite
+- CSV
+- Pillow
 
-1. Dashboard
+## Cara Menjalankan
+1. Install Python.
+2. Install Pillow dengan:
+   pip install pillow
+3. Jalankan file Python utama.
 
-Menampilkan ringkasan transaksi peminjaman dan pengembalian.
-
-Menampilkan jumlah laporan kerusakan.
-
-Menampilkan daftar peminjaman terbaru.
-
-2. Manajemen Peminjaman
-
-Mencatat nama dan kelas peminjam.
-
-Mencatat nama serta jumlah alat.
-
-Menyimpan tanggal dan waktu peminjaman otomatis.
-
-3. Manajemen Pengembalian
-
-Memilih transaksi peminjaman yang akan dikembalikan.
-
-Mencatat penanggung jawab dan jumlah alat.
-
-Mencatat kondisi alat serta keterangan kerusakan.
-
-Memperbarui status peminjaman secara otomatis.
-
-4. Riwayat Transaksi
-
-Menampilkan riwayat peminjaman.
-
-Mengekspor data peminjaman dan pengembalian ke format CSV.
-
-Menghapus transaksi yang salah dicatat.
-
-Memilih dan menghapus beberapa transaksi sekaligus.
-
-5. Sistem Penyimpanan Database
-
-Menggunakan SQLite untuk menyimpan data secara lokal.
-
-Database disimpan dalam file bengkel_track.db.
-
-Lokasi penyimpanan permanen berada di %LOCALAPPDATA%\BengkelTrack.
-
-Data tetap tersimpan meskipun aplikasi diperbarui atau dijalankan ulang, selama database tidak dihapus.
-
-🎨 Tampilan Antarmuka
-
-Menggunakan kombinasi warna merah, hitam, dan putih dengan desain modern dan sederhana. Aplikasi juga dilengkapi logo untuk memperkuat identitas tampilan.
-
-🚀 Tujuan dan Manfaat
-
-Bengkel Track dikembangkan untuk mempermudah pencatatan transaksi, mengurangi kesalahan administrasi, memantau status peminjaman, serta mendokumentasikan kondisi peralatan bengkel.
-
-🔮 Pengembangan Selanjutnya
-
-Sistem login pengguna.
-
-Manajemen inventaris dan stok alat.
-
-Pencarian dan filter transaksi.
-
-Pencetakan bukti transaksi.
-
-Backup dan pemulihan database.
-
-Pengembangan ke jaringan lokal atau cloud.
-
-Bengkel Track – Digitalisasi Administrasi Peminjaman Alat Bengkel.
+## Pembuat
+Clearesta Danish Ryu Ramadhan
+XI TKJ 1 - Absen 08
+SMKN 1 Kota Kediri
